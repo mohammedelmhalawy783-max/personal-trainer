@@ -1,0 +1,343 @@
+<!--<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Service Details</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:
+    linear-gradient(rgba(0,0,0,0.9), rgba(20,20,20,0.95)),
+    url("https://images.unsplash.com/photo-1517838277536-f5f99be501cd") center/cover no-repeat fixed;
+    color:white;
+    padding:60px 10%;
+}
+
+h1{
+    color:#ff3c3c;
+    margin-bottom:40px;
+    text-align:center;
+}
+
+.service-container{
+    background:rgba(0,0,0,0.75);
+    padding:40px;
+    border-radius:15px;
+    box-shadow: #ffacac;
+}
+
+ul{
+    list-style:none;
+}
+
+li{
+    display:flex;
+    align-items:center;
+    margin-bottom:25px;
+    gap:15px;
+}
+
+li img{
+    width:120px;
+    height:120px;
+    border-radius:10px;
+    object-fit:cover;
+}
+
+.pricing{
+    margin-top:40px;
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.price-card{
+    background:#1c1c1c;
+    padding:20px;
+    border-radius:10px;
+    flex:1;
+    min-width:200px;
+    text-align:center;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.price-card:hover{
+    background:#ff3c3c;
+    transform:scale(1.05);
+}
+
+@media(max-width:768px){
+    li{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1 id="serviceTitle"></h1>
+
+<div class="service-container">
+
+<ul>
+
+<li>
+<img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061" alt="">
+<span>نظام غذائي مخصص حسب هدفك وجسمك</span>
+</li>
+
+<li>
+<img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b" alt="">
+<span>برنامج تمارين احترافي مناسب لمستواك</span>
+</li>
+
+<li>
+<img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" alt="Progress Tracking">
+<span>متابعة أسبوعية وتعديل الخطة حسب تقدمك</span>
+</li>
+
+<li>
+<img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61" alt="Workout Video">
+<span>فيديوهات شرح لكل تمرين بالتفصيل</span>
+</li>
+
+<li>
+<img src="https://images.unsplash.com/photo-1521791136064-7986c2920216" alt="">
+<span>الرد على جميع استفساراتك ودعم كامل</span>
+</li>
+
+</ul>
+
+<div class="pricing">
+
+<div class="price-card" onclick="selectPlan('1 Month','1000 EGP')">
+<h4>1 Month</h4>
+<p>1000 EGP</p>
+</div>
+
+<div class="price-card" onclick="selectPlan('3 Months','2500 EGP')">
+<h4>3 Months</h4>
+<p>2500 EGP</p>
+</div>
+
+<div class="price-card" onclick="selectPlan('6 Months','4500 EGP')">
+<h4>6 Months</h4>
+<p>4500 EGP</p>
+</div>
+
+<div class="price-card" onclick="selectPlan('12 Months','8000 EGP')">
+<h4>12 Months</h4>
+<p>8000 EGP</p>
+</div>
+
+</div>
+
+</div>
+
+<script>
+const service = localStorage.getItem("serviceName");
+document.getElementById("serviceTitle").innerText = service;
+
+function selectPlan(duration, price){
+localStorage.setItem("selectedService", service);
+localStorage.setItem("selectedDuration", duration);
+localStorage.setItem("selectedPrice", price);
+window.location.href = "subscription.html";
+}
+</script>
+
+</body>
+</html>-->
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Service Details</title>
+<style>
+
+body {
+        margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0a0a0a;
+    color: #eee;
+    line-height: 1.6;
+    padding: 50px 10%;
+    background-image: radial-gradient(rgba(50,50,50,0.05) 1px, transparent 1px);
+    background-size: 60px 60px;
+    background:
+    linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)),
+    url("https://images.unsplash.com/photo-1648235692910-947cb90ddd97?auto=format&fit=crop&fm=jpg&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8ZGFyayUyMGd5bXxlbnwwfHwwfHx8MA%3D%3D&ixlib=rb-4.1.0&q=60&w=3000") center/cover no-repeat;
+    color: #eee;
+    
+     
+}
+
+
+/* العناوين */
+h1, h2 {
+    color: #7e0901;
+    margin-bottom: 20px;
+}
+
+/* كروت الميزات */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.card {
+    background-color: #1a1a1a;
+    border-radius: 12px;
+    padding: 20px;
+    flex: 1 1 300px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+/* محتوى الكارت */
+.card-content {
+    flex: 1;
+}
+
+/* كروت الاشتراك */
+.subscription-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.subscription-card {
+    background-color: #222;
+    flex: 1 1 150px;
+    text-align: center;
+    padding: 25px;
+    border-radius: 12px;
+    transition: transform 0.2s, background-color 0.2s;
+    cursor: pointer;
+}
+
+.subscription-card:hover {
+    transform: scale(1.05);
+    background-color: #7e0901;
+    color: #fff;
+}
+
+/* أزرار */
+.subscription-card button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #1f1f1f;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.subscription-card button:hover {
+    background-color: #404040;
+}
+
+@media(max-width:768px){
+    body {
+        padding: 20px;
+    }
+    .card-container, .subscription-container {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+<body>
+
+<h1>تفاصيل الخدمة</h1>
+
+<h2>مميزات النظام</h2>
+<div class="card-container">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061" alt="نظام غذائي">
+        <div class="card-content">
+            <h3>نظام غذائي مخصص</h3>
+            <p>وجبات متوازنة وطبق صحي لكل يوم لتحقيق أهدافك.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=80&q=60" alt="تمارين">
+        <div class="card-content">
+            <h3>تمارين متكاملة</h3>
+            <p>برامج تمارين مصممة لتحسين اللياقة وحرق الدهون.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=80&q=60" alt="متابعة شهرية">
+        <div class="card-content">
+            <h3>متابعة شهرية</h3>
+            <p>تعديل الخطة حسب تقدمك ومتابعة أسبوعية مع مدربك.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.insurancecanopy.com/u/2022/03/28155645/online-pt-series3-hero-march-28-2022.jpg" alt="فيديوهات">
+        <div class="card-content">
+            <h3>فيديوهات شرح التمارين</h3>
+            <p>فيديوهات تعليمية توضح كل تمرين لتقوم به بشكل صحيح.</p>
+        </div>
+    </div>
+</div>
+
+<h2>الاشتراك</h2>
+<div class="subscription-container">
+    <div class="subscription-card">
+        <h3>1 شهر</h3>
+        <p>800 جنيه</p>
+        <a href="book.html"><button>احجز الآن</button></a>
+    </div>
+    <div class="subscription-card">
+        <h3>3 شهور</h3>
+        <p>1500 جنيه</p>
+        <a href="book.html"><button>احجز الآن</button></a>
+    </div>
+    <div class="subscription-card">
+        <h3>6 شهور</h3>
+        <p>4600 جنيه</p>
+        <a href="book.html"><button>احجز الآن</button></a>
+    </div>
+    <div class="subscription-card">
+        <h3>12 شهر</h3>
+        <p>9000 جنيه</p>
+        <a href="book.html"><button>احجز الآن</button></a>
+    </div>
+</div>
+
+</body>
+</html>

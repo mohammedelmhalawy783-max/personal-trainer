@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | تواصل معنا</title>
+<style>
+    /* الخلفية الداكنة للجيم */
+    body {
+        background:
+            linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)),
+            url("https://images.unsplash.com/photo-1648235692910-947cb90ddd97?auto=format&fit=crop&fm=jpg&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8ZGFyayUyMGd5bXxlbnwwfHwwfHx8MA%3D%3D&ixlib=rb-4.1.0&q=60&w=3000") center/cover no-repeat;
+        color: #eee;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+    .container {
+        max-width: 800px;
+        margin: 50px auto;
+        background: rgba(0,0,0,0.7);
+        padding: 40px;
+        border-radius: 15px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+
+    h1 {
+        text-align: center;
+        font-size: 2.5em;
+        margin-bottom: 10px;
+        color: #f4f4f4;
+    }
+
+    p.intro {
+        text-align: center;
+        margin-bottom: 30px;
+        font-size: 1.1em;
+        color: #ccc;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+    }
+
+    label {
+        margin-bottom: 5px;
+        margin-top: 15px;
+        font-weight: bold;
+        color: #fff;
+    }
+
+    input, textarea {
+        padding: 12px;
+        border-radius: 8px;
+        border: none;
+        margin-bottom: 10px;
+        font-size: 1em;
+        background: #222;
+        color: #eee;
+        resize: none;
+    }
+
+    textarea {
+        min-height: 120px;
+    }
+
+    button {
+        margin-top: 20px;
+        padding: 15px;
+        background-color: #7e0901;
+        color: #fff;
+        font-size: 1.2em;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background-color: #e60000;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        color: #ccc;
+        font-size: 0.9em;
+        margin-top: 40px;
+        border-top: 1px solid #444;
+    }
+    footer a:hover
+    {
+        color: #7e0901;
+    }
+
+    a {
+        color: #ccc;
+        text-decoration: none;
+        margin: 0 10px;
+    }
+
+    a:hover {
+        color: #fff;
+    }
+
+    @media (max-width: 600px) {
+        .container {
+            margin: 20px;
+            padding: 20px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Contact Us | تواصل معنا</h1>
+    <p class="intro">Have any questions or want to book a session? Fill out the form below and we will get back to you as soon as possible.<br>هل لديك أي أسئلة أو تريد حجز جلسة؟ املأ النموذج أدناه وسنرد عليك في أقرب وقت ممكن.</p>
+    
+    <form action="#" method="POST">
+        <label for="name">Name | الاسم</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        <label for="email">Email | البريد الإلكتروني</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <label for="phone">Phone | رقم الهاتف</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+
+        <label for="message">Message | الرسالة</label>
+        <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+
+        <button type="submit">Send Message | إرسال</button>
+    </form>
+</div>
+
+<footer>
+    &copy; 2026 Gym & Nutrition. All Rights Reserved | جميع الحقوق محفوظة<br>
+    <a href="index.html">Home | الصفحة الرئيسية</a> | 
+    <a href="service.html">Services | الخدمات</a> 
+    
+</footer>
+
+</body>
+</html>
